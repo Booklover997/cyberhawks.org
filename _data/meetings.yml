@@ -1,0 +1,24 @@
+- title: General meeting
+  date: Wednesday
+  time: 12:00 to 1:00 pm
+  room: Cyber Range, room 109
+  icon: users.svg
+  accent: general
+- title: Cyber unit
+  date: Wednesday
+  time: 12–1pm
+  room: Cyber Range, room 109
+  icon: terminal.svg
+  accent: cyberunit
+- title: Red team
+  date: Wednesday
+  time: 12–1pm
+  room: room 274
+  icon: sword.svg
+  accent: redteam
+- title: Blue team
+  date: Wednesday
+  time: 12–1pm
+  room: room 274
+  icon: shield.svg
+  accent: blueteam

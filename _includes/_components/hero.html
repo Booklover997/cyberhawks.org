@@ -1,0 +1,8 @@
+<div class="hero">
+  <div class="hero-text">
+    <h1>{{ include.title }}</h1>
+    <h4>{{ include.text | markdownify }}</h4>
+    <button><img src="{{ '/assets/images/discord.svg' | relative_url }}">Join</button>   
+  </div>
+    <img class="hero-logo" src="{{ include.image | relative_url }}" alt="{{ include.alt }}">
+</div>

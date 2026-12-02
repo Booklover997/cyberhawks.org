@@ -1,0 +1,13 @@
+<header>
+  <div class="content flex">
+    <a class ='underline flex' href="{{ '/' | relative_url }}">
+      <img src="{{ '/assets/images/logo.svg' | relative_url }}" alt="CyberHawks" height="50">
+      <h2 >CyberHawks</h1>
+    </a>
+    <nav>
+      {% for item in site.data.navigation.main %}
+        <a class="underline" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
