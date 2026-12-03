@@ -1,6 +1,6 @@
 ---
 title: Software-Defined Radio (SDR)
-layout: post
+layout: content
 ---
 
 With these resources, you can learn how to capture, replay, and demodulate radio

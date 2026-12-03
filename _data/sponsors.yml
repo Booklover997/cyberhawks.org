@@ -1,0 +1,14 @@
+- name: CompTIA
+  url: https://www.comptia.org/
+  pic: /assets/images/CompTIA.svg
+  description: Replace with one or two sentences on what CompTIA provides to the club.
+
+- name: OffSec
+  url: https://www.offsec.com/
+  pic: /assets/images/Offsec.svg
+  description: Replace with one or two sentences on what OffSec provides to the club.
+
+- name: CyberWave
+  url: https://training.cyberwave.network/en
+  pic: /assets/images/cwlogoblack.png
+  description: Replace with one or two sentences on what CyberWave provides to the club.

@@ -1,6 +1,6 @@
 ---
 title: NCL Challenge Tools
-layout: post
+layout: content
 ---
 
 - [Template for NCL Team Game Spreadsheet](https://docs.google.com/spreadsheets/d/1LbWelsiOC644HMjEbczUHIytiA-4EeqH/copy)  

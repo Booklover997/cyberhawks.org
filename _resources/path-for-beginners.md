@@ -1,6 +1,6 @@
 ---
 title: Path for Beginners
-layout: default
+layout: content
 ---
 
 No experience? No problem!

@@ -1,6 +1,6 @@
 ---
 title: OSINT
-layout: post
+layout: content
 ---
 
 With these resources, you can learn how to conduct

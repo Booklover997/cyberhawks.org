@@ -1,0 +1,18 @@
+---
+layout: default
+---
+<div class="news">
+<div class="content">
+<h1>News </h1>
+{% for item in site.data.news %}
+  <a class="news-card" href="{{ item.url }}">
+    {% if item.image %}<img src="{{ '/assets/images/news/' | append: item.image | relative_url }}" alt="">{% endif %}
+    <div class="info">
+        <h3>{{ item.title }}</h3>    
+        <div class="date">{{ item.domain }}{% if item.published %} · {{ item.published | date: "%b %-d, %Y" }}{% endif %}</div>
+        <p class="desc">{{item.description}}</p>
+    </div>
+  </a>
+{% endfor %}
+</div>
+</div>

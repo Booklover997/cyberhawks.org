@@ -1,6 +1,6 @@
 ---
 title: Cryptography
-layout: default
+layout: content
 ---
 
 With these resources, you can learn the basics of hashes,
