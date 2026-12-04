@@ -9,15 +9,19 @@ title: Events
     <div class="flex event-list">
         {% for event in site.data.events.upcoming %}
             {% if event.url %}
-                <a class="sponsor-card info-card" href="{{ event.url }}">
+                {% if event.local %}
+                    {% assign href = event.url | relative_url %}
+                {% else %}
+                    {% assign href = event.url %}
+                {% endif %}
+                <a class="sponsor-card info-card" href="{{ href }}">
                     <h3>{{ event.title }}</h3>
-                    <h2>{{event.description}}</h2>
+                    <h2>{{ event.description }}</h2>
                 </a>
             {% else %}
                 <div class="sponsor-card info-card">
                     <h3>{{ event.title }}</h3>
-                                        <h2>{{event.description}}</h2>
-
+                    <h2>{{ event.description }}</h2>
                 </div>
             {% endif %}
         {% endfor %}
@@ -28,17 +32,21 @@ title: Events
 <div class="content">
     <h3>Archive</h3>
     <div class="flex event-list">
-       {% for event in site.data.events.archive %}
+        {% for event in site.data.events.archive %}
             {% if event.url %}
-                <a class="sponsor-card info-card" href="{{ event.url }}">
+                {% if event.local %}
+                    {% assign href = event.url | relative_url %}
+                {% else %}
+                    {% assign href = event.url %}
+                {% endif %}
+                <a class="sponsor-card info-card" href="{{ href }}">
                     <h3>{{ event.title }}</h3>
-                    <h2>{{event.description}}</h2>
+                    <h2>{{ event.description }}</h2>
                 </a>
             {% else %}
                 <div class="sponsor-card info-card">
                     <h3>{{ event.title }}</h3>
-                                        <h2>{{event.description}}</h2>
-
+                    <h2>{{ event.description }}</h2>
                 </div>
             {% endif %}
         {% endfor %}
