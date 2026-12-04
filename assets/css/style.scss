@@ -24,12 +24,21 @@ button {
 *{
     margin:0;
     padding:0;
+          font-family: $font-primary;
+
         color:var(--navy);
     text-decoration: none;
 }
+h2{ font-weight: normal; margin:0.5rem 0;
+  color : #415D92;
+}
+.blue h2 {
+  color:var(--grey);
+}
 
-
-
+.hawkwhite {
+  background:var(--white);
+}
 .content{ 
     font-family: $font-primary; 
     margin:0 auto;
@@ -37,14 +46,16 @@ button {
     max-width: 60rem;
 }
 .blue {background-color: var(--navy);
-* {
+h1, p, h4,h3, h5, h6 , a{
     color:var(--white);
 }}
 
 h1 {
     font-size: 44px;
 }
-
+h3 {
+  font-size:28px;
+}
 
 
 
@@ -142,35 +153,43 @@ h1 {
 }
 .card-title{
     display:flex;
+    align-items: center;
 }
 
 //compete
 .compete {
-  height: 30rem;
 
   img { max-width: 75%; height: auto; border-radius: 10px;}
 
   .trophy { height: 21rem; width: auto; }
-  h2{color:var(--grey); font-weight: normal; margin:0.5rem 0;}
 }
 
 .flex {
   display: flex;
-  align-items: center;
+  align-items: stretch;
   justify-content: space-between;
+  gap :2rem;
+
 }
 
+@media (max-width: 700px) {
+  .flex, .tags {
+    flex-wrap: wrap;
+  }
+
+}
 //link
 
 .learn a:hover, .underline:hover, .underline:hover *{
     color:var(--white);
   }
-  .learn a, .underline{
+.learn a, .underline{
     color:var(--navy);
-      font-family: $font-primary;
     font-size:20px;
     position:relative;
     text-decoration: none;
+      width: fit-content;
+
 
       z-index:7;
     
@@ -224,16 +243,35 @@ header img{
 
 header {
   background: var(--navy);
-  padding: 0.75rem 2rem;
+  padding: 0.75rem 0;
   position: sticky;
   top: 0;
   z-index: 10;
+  .nav{
+      margin:auto;
+      max-width: 60rem;
+      justify-content: space-between;
+  }
   .flex {
-      max-width: 66rem;
-  margin:auto;
+  gap:0;
+  align-items: center;
+  }
+  h2 {
+    font-weight: bold;
   }
 }
+header .promo {
+  background: var(--white);
+  color: var(--navy);
+  padding: 0.5rem 1.25rem;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: background 120ms ease;
 
+  &:hover {
+    background: var(--grey);
+  }
+}
 
 header * { color: var(--white); }
 
@@ -338,5 +376,48 @@ header nav {
     background:var(--normwhite);
     color: var(--navy);
     margin:0;
+  }
+}
+
+.comp-info {
+  gap: 4rem;
+  .blue {
+    border-radius: 1rem;
+    width:40%;
+    padding:2rem;
+  }
+}
+
+.info-card {
+  height:auto;
+  width:27%;
+  min-width: 10rem;
+
+
+
+}
+.tags{
+  display:flex;
+  gap:1rem;
+}
+.tag {
+  border-radius:25px;
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--grey);
+}
+.column {
+  flex-direction: column;
+  width:50%;
+  gap: 1rem;
+  .info-card {
+    width:100%;
+  }
+}
+
+
+// footer
+.footer {
+  .flex {
+    width:auto;
   }
 }

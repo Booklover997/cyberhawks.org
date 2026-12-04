@@ -1,13 +1,15 @@
 main:
   - title: "News"
     url: /News/
-  - title: "Service"
-    url: /Service/
+  - title: "Serve"
+    url: /Serve/
   - title: "Learn"
     url: /Learn/
-  - title: "Scholarships"
-    url: /Scholarships/
+  - title: "Events"
+    url: /Events/
   - title: "Sponsors"
     url: /sponsors/
-  - title: "FLEDGLINGS"
-    url: /fledglings/
+
+promo:
+  - title: "Fledglings"
+    url: events/fledgelings.html
