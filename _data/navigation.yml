@@ -1,12 +1,12 @@
 main:
   - title: "News"
-    url: /News/
+    url: /news/
   - title: "Serve"
-    url: /Serve/
+    url: /serve/
   - title: "Learn"
-    url: /Learn/
+    url: /learn/
   - title: "Events"
-    url: /Events/
+    url: /events/
   - title: "Sponsors"
     url: /sponsors/
 
