@@ -959,6 +959,23 @@ header .underline:hover::before {
   transform: translateY(-4px);
   box-shadow: var(--shadow-md);
 }
+a.minutes-item {
+  display: block;
+  color: inherit;
+}
+.meeting-desc {
+  color: #555;
+  font-style: italic;
+  margin-bottom: 1.5rem;
+}
+.meeting-body h3 {
+  font-size: 1.25rem;
+  color: var(--steel);
+  margin: 1.75rem 0 0.5rem;
+}
+.meeting-body ul ul, .meeting-body ol ol { margin: 0.25rem 0 0.5rem; }
+.back-link { margin-top: 2.5rem; }
+.back-link a { font-weight: 600; }
 .acc-inner .minutes-item { margin: 1rem 0; }
 .acc-inner .minutes-item:first-child { margin-top: 0.25rem; }
 .minutes-item h3 { font-size: 1.2rem; }
