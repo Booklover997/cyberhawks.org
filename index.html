@@ -1,33 +1,223 @@
----
-layout: default
----
-<div class="content">
-  {% include _components/hero.html
-title="CyberHawks at UNG"
-text="the cybersecurity club at the University of North Georgia."
-image="/assets/images/logo.svg"
-alt="CyberHawks logo"
-%}
-
-
-{% include meetings.html
-%}
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The CyberHawks are the cybersecurity club at the University of North Georgia. We compete in CTFs, serve our communities, and learn critical cybersecurity skills.">
+  <title>CyberHawks · University of North Georgia</title>
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261209">
+  <script src="/assets/js/main.js?v=20261209" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+  <header>
+    <div class="flex nav">
+      <a class="brand" href="/">
+        <img src="/assets/images/logo.svg" alt="CyberHawks">
+        <h2>CyberHawks</h2>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a class="underline" href="/learn/">Learn</a>
+        <a class="underline" href="/news/">News</a>
+        <a class="underline" href="/events/">Events</a>
+        <a class="underline" href="/activities/">Activities</a>
+        <a class="underline" href="/meetings/">Meetings</a>
+        <a class="underline" href="/governance/">Governance</a>
+        <a class="underline" href="/contributing/">Contributing</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="hero-band">
+  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>CyberHawks <span class="accent" data-decode>at UNG</span></h1>
+      <h4 class="hero-tagline"><p>CyberHawks is the cybersecurity club at the University of North Georgia.</p></h4>
+      <div class="hero-terminal" data-terminal="engage --compete --serve --learn">
+        <span class="prompt">guest@cyberhawks:~$</span> <span class="typed"></span><span class="cursor">&nbsp;</span>
+      </div>
+      <div class="hero-actions">
+        <a class="btn" href="https://discord.com/invite/bjZqcqc" target="_blank" rel="noopener">
+          <img src="/assets/images/discord.svg" alt="">Join us on Discord
+        </a>
+        <a class="btn btn-ghost" href="/events/">See upcoming events</a>
+      </div>
+    </div>
+    <img class="hero-logo" src="/assets/images/logo.svg" alt="CyberHawks logo">
   </div>
-<div class = "blue">
-  <div class ="content">
-{% include compete.html %}
-</div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num" data-count-to="4">4</div>
+      <div class="stat-label">Weekly meetings</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count-to="7">7</div>
+      <div class="stat-label">Learning tracks</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count-to="4">4</div>
+      <div class="stat-label">Events hosted</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num" data-count-to="7">7</div>
+      <div class="stat-label">News stories</div>
+    </div>
+  </div>
 </div>
 
-<div class = "content">
-  {% include service.html %}
-</div>
 
-<div class = "blue">
-  <div class ="content">
-{% include learn.html %}
-</div>
-</div>
+<section id="mission" class="content feature reveal">
+  <span class="kicker">About</span>
+  <h1>Our Mission</h1>
+  <h2>We seek to provide hands-on cybersecurity experience to University of North Georgia students by competing in Capture-The-Flag (CTF) events, attending industry conferences, and hosting knowledgable speakers.</h2>
+</section>
 
-<div class="content"></div>
+<section id="meetings" class="content reveal">
+  <div class="section-head">
+    <div>
+      <span class="kicker">Weekly schedule</span>
+      <h1>Meetings</h1>
+    </div>
+  </div>
+  <p style="margin-bottom:1.5rem;">We meet every Wednesday from 12PM&ndash;1PM in the Cyber Range (room 109) of the Cottrell Center.</p>
+  <div class="card-container reveal-group">
+    <div class="card reveal general">
+      <div class="card-title"><svg width="98" height="127" viewBox="0 0 98 127" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M51.2188 0C68.6157 1.73845e-06 82.7188 13.1934 82.7188 29.4678C82.7185 45.7419 68.6156 58.9346 51.2188 58.9346C33.8219 58.9346 19.719 45.7419 19.7188 29.4678C19.7188 13.1934 33.8218 0 51.2188 0ZM51 10C39.9545 10 31.0002 18.3763 31 28.709C31 39.0419 39.9543 47.4189 51 47.4189C62.0457 47.4189 71 39.0419 71 28.709C70.9998 18.3763 62.0455 10 51 10Z" fill-rule="evenodd" clip-rule="evenodd" fill="black"/>
+<path d="M83 65C91.2843 65 98 71.7157 98 80V127H82V83C82 80.2386 79.7614 78 77 78H20C17.2386 78 15 80.2386 15 83V127H0V80C2.5772e-07 71.7157 6.71573 65 15 65H83Z" fill="black"/>
+</svg>
+        <h2>General meeting</h2>
+      </div>
+      <h3 class="card-time">12:00 to 1:00 pm</h3>
+      <h4 class="card-date">Wednesday</h4>
+      <div class="card-room">Cyber Range, room 109</div>
+    </div>
+    <div class="card reveal cyberunit">
+      <div class="card-title"><svg width="63" height="57" viewBox="0 0 63 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.217529" y="49.8164" width="40" height="9.59203" rx="4.79602" transform="rotate(-45.1341 0.217529 49.8164)" fill="#D9D9D9"/>
+<rect x="22.7634" y="47" width="40" height="9.59203" rx="4.79602" fill="#D9D9D9"/>
+<rect x="7.00439" width="40" height="9.90964" rx="4.95482" transform="rotate(44.9773 7.00439 0)" fill="#D9D9D9"/>
+</svg>
+        <h2>Cyber unit</h2>
+      </div>
+      <h3 class="card-time">12–1pm</h3>
+      <h4 class="card-date">Wednesday</h4>
+      <div class="card-room">Cyber Range, room 109</div>
+    </div>
+    <div class="card reveal redteam">
+      <div class="card-title"><svg width="146" height="146" viewBox="0 0 146 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M137 71C137 106.346 108.346 135 73 135C37.6538 135 9 106.346 9 71C9 35.6538 37.6538 7 73 7C108.346 7 137 35.6538 137 71ZM22.4429 71C22.4429 98.9219 45.0781 121.557 73 121.557C100.922 121.557 123.557 98.9219 123.557 71C123.557 43.0781 100.922 20.4429 73 20.4429C45.0781 20.4429 22.4429 43.0781 22.4429 71Z" fill="#D9D9D9"/>
+<path d="M106 70.5C106 89.0015 91.0015 104 72.5 104C53.9985 104 39 89.0015 39 70.5C39 51.9985 53.9985 37 72.5 37C91.0015 37 106 51.9985 106 70.5ZM51.6397 70.5C51.6397 82.0208 60.9792 91.3603 72.5 91.3603C84.0208 91.3603 93.3603 82.0208 93.3603 70.5C93.3603 58.9792 84.0208 49.6397 72.5 49.6397C60.9792 49.6397 51.6397 58.9792 51.6397 70.5Z" fill="#D9D9D9"/>
+<rect x="65" width="16" height="146" rx="8" fill="#D9D9D9"/>
+<rect y="65" width="146" height="16" rx="8" fill="#D9D9D9"/>
+</svg>
+        <h2>Red team</h2>
+      </div>
+      <h3 class="card-time">12–1pm</h3>
+      <h4 class="card-date">Wednesday</h4>
+      <div class="card-room">room 274</div>
+    </div>
+    <div class="card reveal blueteam">
+      <div class="card-title"><svg width="57" height="65" viewBox="0 0 57 65" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M52 0C54.7614 7.08682e-07 57 2.23858 57 5V33.9531C57 49.0788 46.1562 62.0292 31.2656 64.6855C30.0973 64.894 28.8953 64.8997 27.7246 64.7051C11.7837 62.0541 9.04e-05 48.2477 0 32.0879V5C0 2.23858 2.23858 2.0133e-08 5 0H52ZM11 7C8.23858 7 6 9.23858 6 12V32.0342C6.00007 44.7926 15.3098 55.6891 27.8975 57.7695C28.8155 57.9213 29.7576 57.9173 30.6738 57.7549C42.4321 55.6703 51 45.4494 51 33.5078V12C51 9.23858 48.7614 7 46 7H11Z" fill="#D9D9D9"/>
+</svg>
+        <h2>Blue team</h2>
+      </div>
+      <h3 class="card-time">12–1pm</h3>
+      <h4 class="card-date">Wednesday</h4>
+      <div class="card-room">room 274</div>
+    </div>
+  </div>
+</section>
+
+<section id="compete" class="band dark">
+  <div class="content feature reveal">
+    <span class="kicker">Compete</span>
+    <h1>Competitions</h1>
+    <h2>In competitions across the country</h2>
+    <div class="feature-media">
+      <img src="/assets/images/dcwf.jpg" alt="CyberHawks team at a collegiate competition">
+      <img class="trophy" src="/assets/images/nigeltrophy.svg" alt="Nigel trophy awarded to CyberHawks">
+    </div>
+    <a class="link-arrow underline" href="/news/">Read the latest news</a>
+  </div>
+</section>
+
+<section id="serve" class="content feature reveal">
+  <span class="kicker">Serve</span>
+  <h1>Community service</h1>
+  <h2>Sharing security skills with local communities</h2>
+  <div class="feature-media">
+    <img src="/assets/images/service.png" alt="CyberHawks community service event">
+  </div>
+  <a class="link-arrow underline" href="/events/">See our events</a>
+</section>
+
+<section id="learn" class="band dark">
+  <div class="content feature reveal">
+    <span class="kicker">Learn</span>
+    <h1>Training tracks</h1>
+    <h2>Building critical skills for national defense</h2>
+    <div class="feature-media">
+      <img src="/assets/images/learn.png" alt="CyberHawks learning resources">
+    </div>
+    <a class="link-arrow underline" href="/learn/">Browse resources</a>
+  </div>
+</section>
+
+<section id="contact" class="content feature reveal">
+  <span class="kicker">Contact</span>
+  <h1>Get in touch</h1>
+  <p>Please reach out to the officers through email or Discord. You can find both on UNG Connect.</p>
+  <div style="display:flex;gap:1.25rem;flex-wrap:wrap;align-items:center;margin-top:1.25rem;">
+    <a class="btn" href="https://forms.office.com/r/3eYPwe9NpR" target="_blank" rel="noopener">Anonymous Feedback Form</a>
+    <a class="underline" href="mailto:Cyberhawks@ung.edu">Cyberhawks@ung.edu</a>
+  </div>
+</section>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="/assets/images/logo.svg" alt="CyberHawks">
+        <p>The cybersecurity club at the University of North Georgia. We compete, serve, and learn &mdash; building critical skills for national defense.</p>
+        <p class="footer-secret">VHJ5IGhhcmRlcg==</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="/learn/">Learn</a>
+        <a href="/news/">News</a>
+        <a href="/events/">Events</a>
+        <a href="/activities/">Activities</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTF Platform</a>
+      </div>
+      <div class="footer-col">
+        <h3>Club Info</h3>
+        <a href="/governance/">Governance</a>
+        <a href="/contributing/">Contributing</a>
+        <a href="/meetings/">Meetings</a>
+        <a href="/sponsors/">Sponsors</a>
+        <a href="/events/fledgelings.html">Fledglings</a>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="mailto:Cyberhawks@ung.edu">Email</a>
+        <a href="https://discord.com/invite/bjZqcqc" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ung_cyberhawks/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>A registered student organization at The University of North Georgia. This site is run by students and is not an official university website.</p>
+      <p>&copy; 2026 CyberHawks &middot; University of North Georgia</p>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+</body>
+</html>
