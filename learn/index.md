@@ -3,6 +3,7 @@ layout: default
 title: Resources
 ---
 <div class="content" markdown="1">
+# Resources
 Through participating in competitions, we've identified
 where cybersecurity education is sometimes lacking, and
 designed some training tracks to fill in those gaps.

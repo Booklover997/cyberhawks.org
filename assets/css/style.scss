@@ -66,7 +66,7 @@ h3 {
 .hero {
     display:flex;
     justify-content: space-around;
-    .hero-logo {height: 20rem; }
+    .hero-logo {height: 25rem; }
 
 }
 .hero-text {
@@ -78,7 +78,10 @@ h3 {
     h1{
         font-size:56px;
     }
-   
+   h4 {
+    font-weight: normal;
+    color:var(--grey);
+   }
 }
  button{
         align-items: center;
@@ -130,26 +133,35 @@ h3 {
          * svg *  {
         fill:#B42318;
     }
+        color: #B42318;
+
  
 }
 
 .blueteam {
     border-left: 6px solid  #185FA5;
       * svg * {
-        fill:#185FA5
+        fill:#185FA5;
     }
+        color: #185FA5;
+
 }
 .cyberunit {
     border-left: 6px solid #0F6E56 ;
          * svg * {
         fill:#0F6E56;
     }
+    color: #0F6E56;
 }
 .general {
      border-left: 6px solid #7A4F00 ;
           * svg * {
         fill:#7A4F00;
     }
+        color: #7A4F00;
+
+        
+
 }
 .card-title{
     display:flex;
@@ -158,7 +170,7 @@ h3 {
 
 //compete
 .compete {
-
+  h2 {font-weight: bold;}
   img { max-width: 75%; height: auto; border-radius: 10px;}
 
   .trophy { height: 21rem; width: auto; }
