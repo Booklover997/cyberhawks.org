@@ -233,16 +233,13 @@ def page(title, description, body_html, meta_desc):
         <a href="../../news/">News</a>
         <a href="../../events/">Events</a>
         <a href="../../activities/">Activities</a>
-        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTF Platform</a>
       </div>
       <div class="footer-col">
         <h3>Club Info</h3>
         <a href="../">About</a>
-        <a href="../governance/">Governance</a>
-        <a href="../contributing/">Contributing</a>
-        <a href="../meetings/">Meetings</a>
         <a href="../../sponsors/">Sponsors</a>
         <a href="../../events/fledgelings.html">Fledglings</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTFd</a>
       </div>
       <div class="footer-col">
         <h3>Connect</h3>
@@ -342,16 +339,13 @@ def index_html(years):
         <a href="../../news/">News</a>
         <a href="../../events/">Events</a>
         <a href="../../activities/">Activities</a>
-        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTF Platform</a>
       </div>
       <div class="footer-col">
         <h3>Club Info</h3>
         <a href="../">About</a>
-        <a href="../governance/">Governance</a>
-        <a href="../contributing/">Contributing</a>
-        <a href="../meetings/">Meetings</a>
         <a href="../../sponsors/">Sponsors</a>
         <a href="../../events/fledgelings.html">Fledglings</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTFd</a>
       </div>
       <div class="footer-col">
         <h3>Connect</h3>
