@@ -1,6 +1,7 @@
-<h1>Meetings</h1>
+<div class="content"><h1>Meetings</h1>
 <div class="card-container">
   {% for meet in site.data.meetings %}
     {% include _components/card.html accent=meet.accent title=meet.title date=meet.date time=meet.time room=meet.room icon=meet.icon %}
   {% endfor %}
+</div>
 </div>
