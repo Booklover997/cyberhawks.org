@@ -188,22 +188,16 @@ li {
    Header / navbar
    ============================================================ */
 header {
-  background: rgba(1, 39, 110, 0.92);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  padding: 0.75rem 0;
+  background: var(--navy);
+  padding: 0.25rem 0;
   position: sticky;
   top: 0;
-  z-index: 50;
-  transition: padding var(--transition), box-shadow var(--transition); }
-  header.scrolled {
-    padding: 0.45rem 0;
-    box-shadow: var(--shadow-md); }
+  z-index: 50; }
   header * {
     color: var(--white); }
   header .nav {
     margin: auto;
-    max-width: 72rem;
+    max-width: 60rem;
     padding: 0 1.5rem;
     justify-content: space-between;
     align-items: center;
@@ -222,10 +216,10 @@ header {
       margin: 0; }
   header nav {
     display: flex;
-    gap: 1.1rem;
+    gap: 1.5rem;
     align-items: center; }
   header nav a {
-    font-size: 0.92rem;
+    font-size: 1.25rem;
     white-space: nowrap; }
   header .underline {
     color: var(--white); }
