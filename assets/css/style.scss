@@ -195,6 +195,7 @@ h3 {
 .learn a:hover, .underline:hover, .underline:hover *{
     color:var(--white);
   }
+
 .learn a, .underline{
     color:var(--navy);
     font-size:20px;
@@ -228,7 +229,7 @@ h3 {
 
 
 
-header, .blue {
+header, .blue, .footer{
     .underline:hover, .underline:hover *{
     color:var(--navy);
   }
@@ -241,11 +242,26 @@ header, .blue {
     background:var(--white);
   }
 }
+
+//footer
+.footer {
+  * {
+    color:var(--grey);
+  }
+  .underline {
+    font-size:0.98rem;
+    color :var(--grey);
+  }
+  p {
+    font-weight: bold;
+    font-size:1rem;
+  }
+}
 //navbar
-header .underline::before {
+.footer .underline::before, header .underline::before, footer .underline::before {
     background:var(--navy);
 }
-header .underline:hover::before  {
+.footer .underline:hover::before, header .underline:hover::before  {
     background:var(--white);
 }
 
@@ -255,7 +271,7 @@ header img{
 
 header {
   background: var(--navy);
-  padding: 0.75rem 0;
+  padding: 0.25rem 0;
   position: sticky;
   top: 0;
   z-index: 10;
@@ -431,6 +447,16 @@ header nav {
 .footer {
   .flex {
     width:auto;
+  }
+  .flex .flex {
+    justify-content: flex-start;
+    gap:0.50rem;
+  }
+  .copyright {
+    border-top: var(--grey) solid 1px;
+    margin-top:1rem;
+    padding-top: 1rem;
+    text-align: center;
   }
 }
 
