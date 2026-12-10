@@ -1,28 +1,107 @@
----
-layout: default
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Thank you to the CyberHawks' sponsors.">
+  <title>Sponsors · CyberHawks</title>
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261209">
+  <script src="../assets/js/main.js?v=20261209" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+  <header>
+    <div class="flex nav">
+      <a class="brand" href="../">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <h2>CyberHawks</h2>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a class="underline" href="../learn/">Learn</a>
+        <a class="underline" href="../news/">News</a>
+        <a class="underline" href="../events/">Events</a>
+        <a class="underline" href="../activities/">Activities</a>
+        <a class="underline" href="../about/">About</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+<div class="content">
+  <span class="kicker">Our supporters</span>
+  <h1>Thank you to our wonderful sponsors</h1>
+  <div class="sponsor-container reveal-group">
+      <a class="sponsor-card reveal" href="https://www.comptia.org/" target="_blank" rel="noopener">
+        <img src="../assets/images/CompTIA.svg" alt="CompTIA">
+        <h2>CompTIA</h2>
+        <p>Industry-standard cybersecurity certifications.</p>
+      </a>
+      <a class="sponsor-card reveal" href="https://www.offsec.com/" target="_blank" rel="noopener">
+        <img class="logo-dark" src="../assets/images/Offsec.svg" alt="OffSec">
+        <h2>OffSec</h2>
+        <p>Penetration testing training and certifications.</p>
+      </a>
+      <a class="sponsor-card reveal" href="https://training.cyberwave.network/en" target="_blank" rel="noopener">
+        <img src="../assets/images/cwlogoblack.png" alt="CyberWave">
+        <h2>CyberWave</h2>
+        <p>Hands-on cyber range training platform.</p>
+      </a>
+  </div>
+</div>
 
 <div class="content">
-<h1> Thank you to our wonderful sponsors</h1>
-<div class="sponsor-container">
-{% for sponsor in site.data.sponsors %}
-{% include _components/sponsor.html name=sponsor.name url=sponsor.url pic=sponsor.pic description=sponsor.description %}
-{% endfor %}
-</div>
-</div>
-
-
-<div class="content blue sponsorpls">
+  <div class="band dark sponsor-callout reveal">
     <div>
-        <h1> Interested?</h1>
-        <p>Contact us to help sponsor competitions, service, and travel! <figure out hwo we want to do this></p>
+      <h1>Interested in sponsoring?</h1>
+      <p>Contact us to help sponsor competitions, community service, and travel.</p>
     </div>
     <div class="info">
-        <button class="white">Contact Us</button>
-        <p>email: Cyberhawks@ung.edu</p> <p>discord: @spaghettispine</p>
+      <a class="btn btn-white" href="mailto:Cyberhawks@ung.edu?subject=Sponsorship">Contact us</a>
+      <p>Email: <a class="underline" href="mailto:Cyberhawks@ung.edu">Cyberhawks@ung.edu</a></p>
+      <p>Discord: @spaghettispine</p>
     </div>
+  </div>
 </div>
-<!-- slight boundary between footer -->
-<div class="content">
-
-</div>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <p>The cybersecurity club at the University of North Georgia. We compete, serve, and learn &mdash; building critical skills for national defense.</p>
+        <p class="footer-secret">VHJ5IGhhcmRlcg==</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="../learn/">Learn</a>
+        <a href="../news/">News</a>
+        <a href="../events/">Events</a>
+        <a href="../activities/">Activities</a>
+      </div>
+      <div class="footer-col">
+        <h3>Club Info</h3>
+        <a href="../about/">About</a>
+        <a href="../sponsors/">Sponsors</a>
+        <a href="../events/fledgelings.html">Fledglings</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTFd</a>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="mailto:Cyberhawks@ung.edu">Email</a>
+        <a href="https://discord.com/invite/bjZqcqc" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ung_cyberhawks/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>A registered student organization at The University of North Georgia. This site is run by students and is not an official university website.</p>
+      <p>&copy; 2026 CyberHawks &middot; University of North Georgia</p>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+</body>
+</html>

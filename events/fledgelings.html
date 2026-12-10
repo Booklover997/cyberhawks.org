@@ -1,86 +1,159 @@
----
-layout: default
----
-<div class="content">
-    <div class="flex comp-info">
-        <div><h1>Fledgelings CTF</h1>
-            <h2>The University of North Georgia is hosting a beginner-friendly Capture the Flag for teams of high school students.</h2>
-            </div>
-            <div class="blue">
-                <h1>Nov 21st</h1>
-                <h2>Dahlonega, Georgia</h2>
-            </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Fledgelings CTF: a beginner-friendly high school Capture the Flag hosted by UNG.">
+  <title>Fledgelings CTF · CyberHawks</title>
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261209">
+  <script src="../assets/js/main.js?v=20261209" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+  <header>
+    <div class="flex nav">
+      <a class="brand" href="../">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <h2>CyberHawks</h2>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a class="underline" href="../learn/">Learn</a>
+        <a class="underline" href="../news/">News</a>
+        <a class="underline" href="../events/">Events</a>
+        <a class="underline" href="../activities/">Activities</a>
+        <a class="underline" href="../about/">About</a>
+      </nav>
     </div>
-</div>
+  </header>
+  <main id="main">
 <div class="content">
-    <div class="flex">
-        <div class="sponsor-card info-card">
-            <h4>When</h4>
-            <p>November 21st
-Expect 8-10 hours</p>
-
-        </div>
-         <div class="sponsor-card info-card">
-            <h4>Who</h4>
-            <p>Any high schooler can compete<br>Teams of 1 to 4, full teams of 4 preferred</p>
-
-        </div>
-         <div class="sponsor-card info-card">
-            <h4>where</h4>
-            <p>The Mike Cottrell College of Business<br>256 S. Chestatee St., Dahlonega, GA 30533</p>
-        </div>
+  <div class="flex comp-info">
+    <div class="reveal">
+      <span class="kicker">Event</span>
+      <h1>Fledgelings CTF</h1>
+      <h2>The University of North Georgia is hosting a beginner-friendly Capture the Flag for teams of high school students.</h2>
     </div>
+    <div class="blue reveal" style="border-radius:16px;padding:2rem;">
+      <h1>Nov 21st</h1>
+      <h2>Dahlonega, Georgia</h2>
+    </div>
+  </div>
 </div>
-<div class='hawkwhite'>
+
 <div class="content">
-    <h3> Categories</h1>
+  <div class="flex reveal-group">
+    <div class="sponsor-card info-card reveal">
+      <h4>When</h4>
+      <p>November 21st<br>Expect 8&ndash;10 hours</p>
+    </div>
+    <div class="sponsor-card info-card reveal">
+      <h4>Who</h4>
+      <p>Any high schooler can compete.<br>Teams of 1 to 4, full teams of 4 preferred.</p>
+    </div>
+    <div class="sponsor-card info-card reveal">
+      <h4>Where</h4>
+      <p>The Mike Cottrell College of Business<br>256 S. Chestatee St., Dahlonega, GA 30533</p>
+    </div>
+  </div>
+</div>
+
+<div class="hawkwhite band">
+  <div class="content reveal">
+    <h3>Categories</h3>
     <div class="tags">
-        <div class="tag">Reverse Engineering</div>
-        <div class="tag">Forensics</div>
-        <div class="tag">Osint</div>
-        <div class="tag">Password Cracking</div>
-        <div class="tag">Possibly a full PWN machine</div>
+      <div class="tag">Reverse Engineering</div>
+      <div class="tag">Forensics</div>
+      <div class="tag">OSINT</div>
+      <div class="tag">Password Cracking</div>
+      <div class="tag">Possibly a full PWN machine</div>
     </div>
     <p>The event is hosted on CTFd.</p>
-</div>
-<div class="content">
-    <h3>What to Bring</h1>
+  </div>
+  <div class="content reveal">
+    <h3>What to bring</h3>
     <ul>
-        <li>Worried that hardware will hold you back? Reach out before the event.</li>
-        <li>Bring your own laptop with a Kali Linux virtual machine.</li>
-        <li>Each team gets one NETLAB VM that students can reach from a Chromebook if they have no laptop.</li>
-
+      <li>Worried that hardware will hold you back? Reach out before the event.</li>
+      <li>Bring your own laptop with a Kali Linux virtual machine.</li>
+      <li>Each team gets one NETLAB VM that students can reach from a Chromebook if they have no laptop.</li>
     </ul>
-</div></div>
-
-<div class="flex content">
-    <div> 
-        <h1> Coaches</h1>
-        <p>Every team needs a faculty member to serve as a coach. This strengthens ties between UNG and Georgia high schools.</p>
-        <ul>
-            <li>Teams from the same school may share a coach.</li>
-            <li>Parents can coach if no faculty member is available.</li>
-            <li>Cannot find a coach? Reach out to Caitlin.</li>
-        </ul>
-    </div>
-  <div class="flex column">
-    <h3> Resources</h3>
-    <a class="sponsor-card info-card" href="https://pwn.college/linux-luminarium/">
-        <h3>Linux Luminarium</h3>
-        <p>Learn the Linux command line.</p>
-    </a>
-    <a class="sponsor-card info-card" href="https://picoctf.org/">
-        <h3>picoCTF</h3>
-        <p>Practice beginner challenges.</p>
-    </a>
+  </div>
 </div>
 
-
+<div class="flex content reveal-group">
+  <div class="reveal">
+    <h3>Coaches</h3>
+    <p>Every team needs a faculty member to serve as a coach. This strengthens ties between UNG and Georgia high schools.</p>
+    <ul>
+      <li>Teams from the same school may share a coach.</li>
+      <li>Parents can coach if no faculty member is available.</li>
+      <li>Cannot find a coach? Reach out to Caitlin.</li>
+    </ul>
+  </div>
+  <div class="flex column reveal">
+    <h3>Resources</h3>
+    <a class="sponsor-card info-card" href="https://pwn.college/linux-luminarium/" target="_blank" rel="noopener">
+      <h3>Linux Luminarium</h3>
+      <p>Learn the Linux command line.</p>
+    </a>
+    <a class="sponsor-card info-card" href="https://picoctf.org/" target="_blank" rel="noopener">
+      <h3>picoCTF</h3>
+      <p>Practice beginner challenges.</p>
+    </a>
+    <a class="sponsor-card info-card" href="https://www.hackthebox.com/" target="_blank" rel="noopener">
+      <h3>Hack The Box</h3>
+      <p>Hands-on security training labs of every skill level.</p>
+    </a>
+  </div>
 </div>
 
-<div class="blue">
-<div class="content">
+<div class="band dark">
+  <div class="content reveal">
     <h3>Registration</h3>
-    <p>Have a faculty member email <a href="mailto:Caitlin.Conneely@ung.edu">Caitlin.Conneely@ung.edu</a>. Registration ends October 31st. There is no cost to attend.</p>
-    <p>Questions: email <a href="mailto:james.goble@ung.edu">james.goble@ung.edu</a> and CC <a href="mailto:Caitlin.Conneely@ung.edu">Caitlin.Conneely@ung.edu</a>.</p>
-</div> </div>
+    <p>Have a faculty member email <a class="underline" href="mailto:Caitlin.Conneely@ung.edu">Caitlin.Conneely@ung.edu</a>. Registration ends October 31st. There is no cost to attend.</p>
+    <p>Questions: email <a class="underline" href="mailto:james.goble@ung.edu">james.goble@ung.edu</a> and CC <a class="underline" href="mailto:Caitlin.Conneely@ung.edu">Caitlin.Conneely@ung.edu</a>.</p>
+  </div>
+</div>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <p>The cybersecurity club at the University of North Georgia. We compete, serve, and learn &mdash; building critical skills for national defense.</p>
+        <p class="footer-secret">VHJ5IGhhcmRlcg==</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="../learn/">Learn</a>
+        <a href="../news/">News</a>
+        <a href="../events/">Events</a>
+        <a href="../activities/">Activities</a>
+      </div>
+      <div class="footer-col">
+        <h3>Club Info</h3>
+        <a href="../about/">About</a>
+        <a href="../sponsors/">Sponsors</a>
+        <a href="../events/fledgelings.html">Fledglings</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTFd</a>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="mailto:Cyberhawks@ung.edu">Email</a>
+        <a href="https://discord.com/invite/bjZqcqc" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ung_cyberhawks/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>A registered student organization at The University of North Georgia. This site is run by students and is not an official university website.</p>
+      <p>&copy; 2026 CyberHawks &middot; University of North Georgia</p>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+</body>
+</html>

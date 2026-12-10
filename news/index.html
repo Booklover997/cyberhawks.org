@@ -1,18 +1,136 @@
----
-layout: default
----
-<div class="news">
-<div class="content">
-<h1>News </h1>
-{% for item in site.data.news %}
-  <a class="news-card" href="{{ item.url }}">
-    {% if item.image %}<img src="{{ '/assets/images/news/' | append: item.image | relative_url }}" alt="">{% endif %}
-    <div class="info">
-        <h3>{{ item.title }}</h3>    
-        <div class="date">{{ item.domain }}{% if item.published %} · {{ item.published | date: "%b %-d, %Y" }}{% endif %}</div>
-        <p class="desc">{{item.description}}</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="News about CyberHawks members, teams, and competitions.">
+  <title>News · CyberHawks</title>
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../favicon-180.png">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261209">
+  <script src="../assets/js/main.js?v=20261209" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress-bar" aria-hidden="true"></div>
+  <header>
+    <div class="flex nav">
+      <a class="brand" href="../">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <h2>CyberHawks</h2>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <a class="underline" href="../learn/">Learn</a>
+        <a class="underline" href="../news/">News</a>
+        <a class="underline" href="../events/">Events</a>
+        <a class="underline" href="../activities/">Activities</a>
+        <a class="underline" href="../about/">About</a>
+      </nav>
     </div>
-  </a>
-{% endfor %}
+  </header>
+  <main id="main">
+<div class="news">
+  <div class="content">
+    <span class="kicker">Updates</span>
+    <h1>News</h1>
+    <div class="reveal-group" style="margin-top:2rem;">
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/11/ung-cyber-students-win-penetration-testing-event.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/0e54894860d8.jpg" alt="">
+        <div class="info">
+          <h3>UNG cyber students win red-team event</h3>
+          <div class="date">ung.edu · Nov 17, 2026</div>
+          <p class="desc">UNG cybersecurity students won the Collegiate Penetration Testing Competition Central Regional from Oct. 31-Nov. 1 to advance to the CPTC Global Finals. Pictured, from left, are James Goble, Thomas Murillo-Bivins, Dagen Shehorn, Rishi Sadu, Robert Linn Jr., and Luke Mallette.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/10/students-take-top-honors-at-aws-ai-event.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/3eacaf25e2f3.jpg" alt="">
+        <div class="info">
+          <h3>Students take top spots at AWS AI event</h3>
+          <div class="date">ung.edu · Oct 8, 2026</div>
+          <p class="desc">UNG swept the top two team spots at the Amazon Web Services Gen AI Challenge at Norwich University in an event that featured all but one of the nation's six senior military colleges. Pictured, from left, are Stewart Cates, Dagen Shehorn, Thomas Murillo-Bivins, Dr. Bryson Payne, Caitlin Conneely, Brianna Walter, Luke Mallette, and James Goble.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/08/cyber-teams-excel-at-summitctf.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/b2cac7bc14cc.jpg" alt="">
+        <div class="info">
+          <h3>Cyber teams excel at SummitCTF</h3>
+          <div class="date">ung.edu · Aug 10, 2026</div>
+          <p class="desc">Cybersecurity teams from UNG took three of the top four spots at SummitCTF at Virginia Tech in the spring. The first-place team included, from left, James Goble, Stewart Cates, Tyler McBride, and Paxton Meyer.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/04/cyber-students-take-national-title-in-d.c.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/98583052405a.jpg" alt="">
+        <div class="info">
+          <h3>Cyber students take national title in D.C.</h3>
+          <div class="date">ung.edu · Apr 20, 2026</div>
+          <p class="desc">An eight-student team from UNG earned a national championship in the Department of War Chief Information Officers Cyber Workforce Competition. Pictured, from left, are Sawyer Shepherd; Tyler McBride; Paxton Meyer; Dagen Shehorn; James Goble; Dr. Bryson Payne, director of UNG's Institute for Cyber Operations; UNG President Michael Shannon; Jonathan Farrington; Caitlin Conneely, deputy director of the Institute for Cyber Operations; Stewart Cates; Dr. John Leyba, dean of UNG's College of Science & Mathematics; and David Atsu.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/04/ung-wins-smc-cyber-fusion-event-at-vmi.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/25361827de8f.jpg" alt="">
+        <div class="info">
+          <h3>UNG wins SMC Cyber Fusion event at VMI</h3>
+          <div class="date">ung.edu · Apr 2, 2026</div>
+          <p class="desc">A four-student team from UNG secured first place at the Senior Military College Cyber Fusion competition held Feb. 26-27 at Virginia Military Institute. Pictured, from left, are Dr. John Leyba, dean of the College of Science & Mathematics; Capt. Alexander Hovious, Army cyber officer and military science faculty member; cadet Danica Heeter; Caitlin Conneely, deputy director of the Institute for Cyber Operations; cadet Charis Rueggeberg; Dr. Bryson Payne, director of the Institute for Cyber Operations; James Goble, UNG CyberHawks Blue Team leader; cadet Wesley Stoudenmier, Cyber Unit Commander; Lt. Gen. James L. Terry, superintendent of the Cadet Leadership Academy; Lt. Col. James Thomasson, commandant of cadets; and Col. Ed Bankston, professor of military science.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/02/ung-third-in-division-1-of-nsa-cyber-event.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/4144cf486b25.jpg" alt="">
+        <div class="info">
+          <h3>UNG third in Division 1 of NSA cyber event</h3>
+          <div class="date">ung.edu · Feb 2, 2026</div>
+          <p class="desc">Cybersecurity students, faculty and alumni from UNG finished third in the nation in Division 1 of the NSA Codebreaker Challenge that ran from Sept. 24-Jan. 14.</p>
+        </div>
+      </a>
+      <a class="news-card reveal" href="https://ung.edu/news/articles/2026/01/students-excel-in-cyber-competitions.php" target="_blank" rel="noopener">
+        <img src="../assets/images/news/36711dafccca.jpg" alt="">
+        <div class="info">
+          <h3>Students excel in fall cyber competitions</h3>
+          <div class="date">ung.edu · Jan 8, 2026</div>
+          <p class="desc">Students from UNG excelled in a pair of competitions in the fall: Cyber Siege and the National Cyber League. Pictured in black shirts, from left, are Sawyer Shepherd, Stewart Cates, Tyler McBride, James Goble, and Paxton Meyer at the Cyber Siege event.</p>
+        </div>
+      </a>
+    </div>
+  </div>
 </div>
-</div>
+  </main>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <img src="../assets/images/logo.svg" alt="CyberHawks">
+        <p>The cybersecurity club at the University of North Georgia. We compete, serve, and learn &mdash; building critical skills for national defense.</p>
+        <p class="footer-secret">VHJ5IGhhcmRlcg==</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="../learn/">Learn</a>
+        <a href="../news/">News</a>
+        <a href="../events/">Events</a>
+        <a href="../activities/">Activities</a>
+      </div>
+      <div class="footer-col">
+        <h3>Club Info</h3>
+        <a href="../about/">About</a>
+        <a href="../sponsors/">Sponsors</a>
+        <a href="../events/fledgelings.html">Fledglings</a>
+        <a href="https://ung.ctfd.io/" target="_blank" rel="noopener">Our CTFd</a>
+      </div>
+      <div class="footer-col">
+        <h3>Connect</h3>
+        <a href="mailto:Cyberhawks@ung.edu">Email</a>
+        <a href="https://discord.com/invite/bjZqcqc" target="_blank" rel="noopener">Discord</a>
+        <a href="https://www.instagram.com/ung_cyberhawks/" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>A registered student organization at The University of North Georgia. This site is run by students and is not an official university website.</p>
+      <p>&copy; 2026 CyberHawks &middot; University of North Georgia</p>
+    </div>
+  </footer>
+  <button class="back-to-top" aria-label="Back to top">&#8593;</button>
+</body>
+</html>
