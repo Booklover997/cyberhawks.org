@@ -759,7 +759,7 @@ header .underline:hover::before {
    Footer
    ============================================================ */
 .footer {
-  background: var(--navy-deep);
+  background: var(--navy);
   color: var(--white);
   margin-top: 3rem; }
   .footer .footer-grid {

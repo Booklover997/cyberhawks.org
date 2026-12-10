@@ -189,7 +189,7 @@ def page(title, description, body_html, meta_desc):
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../../favicon-180.png">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261210">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261211">
   <script src="../../assets/js/main.js?v=20261209" defer></script>
 </head>
 <body>
@@ -295,7 +295,7 @@ def index_html(years):
   <link rel="icon" href="../../favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="../../favicon-180.png">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261210">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261211">
   <script src="../../assets/js/main.js?v=20261209" defer></script>
 </head>
 <body>
